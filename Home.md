@@ -6,9 +6,9 @@ A simple tool for prototyping melodies and harmonies. An excuse to learn music t
 
 ## Current functionality:
 * Notes
-* Chords
-* Cadence playback 
-* Plotting full minor and major scale.
+* Chords (major, minor and diminished)
+* Minor and major scale
+* Cadence 
 ![image](https://user-images.githubusercontent.com/16494571/178099925-080461eb-713f-4af7-b1b7-5797b79c2fa1.png)
 
 ## To-do:

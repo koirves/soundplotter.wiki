@@ -15,6 +15,6 @@ A fun tool for prototyping melodies and harmonies. An excuse to learn music theo
 
 ## To-do:
 * Playback for list of notes
-* Different wave generators (square, triangle, saw)
+* Different wave generators (sine, square, triangle, saw, freehand)
 * New sound generators (noise)
 

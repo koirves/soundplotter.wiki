@@ -15,6 +15,7 @@ A fun tool for prototyping melodies and harmonies. An excuse to learn music theo
 
 ## Ideas:
 * Playback for list of notes, drums, pauses, etc.?
-* Different wave generators (sine, square, triangle, saw, freehand)?
+* Different wave generators (sine, square, triangle, saw)?
+* Freehand sound generator?
 * Random warm and cold sound generators (noise)?
 

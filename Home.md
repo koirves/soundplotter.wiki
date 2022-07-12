@@ -13,8 +13,8 @@ A fun tool for prototyping melodies and harmonies. An excuse to learn music theo
 
 ![image](https://user-images.githubusercontent.com/16494571/178099925-080461eb-713f-4af7-b1b7-5797b79c2fa1.png)
 
-## To-do:
-* Playback for list of notes
-* Different wave generators (sine, square, triangle, saw, freehand)
-* New sound generators (noise)
+## Ideas:
+* Playback for list of notes, drums, pauses, etc.?
+* Different wave generators (sine, square, triangle, saw, freehand)?
+* Random warm and cold sound generators (noise)?
 

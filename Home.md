@@ -5,7 +5,7 @@ Welcome to the soundplotter wiki!
 A fun tool for prototyping melodies and harmonies. An excuse to learn music theory. Visualization, sensing, patterns, trial and error. Can you see sound? Full playback for typed music notations. No predefined direction. Soundplotter is very early prototype and mostly about unscheduled enthusiasm and free time.
 
 ## Current functionality:
-* Notes
+* Musical notes
 * Chords (major, minor and diminished)
 * Minor and major scale
 * Custom cadence cycles

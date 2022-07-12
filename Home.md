@@ -2,7 +2,7 @@ Welcome to the soundplotter wiki!
 
 ## Motivation
 
-A simple tool for prototyping melodies and harmonies. An excuse to learn music theory. Full playback for music notation in under work. Making the script into a library that supports basic music playback functions. Soundplotter is still very early prototype.
+A simple tool for prototyping melodies and harmonies. An excuse to learn music theory. Visualization, sensing, patterns, trial and error. Can you see sound? Full playback for music notation in under work. Making the script into a library that supports basic music playback functions. Soundplotter is still very early prototype.
 
 ## Current functionality:
 * Notes

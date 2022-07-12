@@ -8,7 +8,8 @@ A fun tool for prototyping melodies and harmonies. An excuse to learn music theo
 * Notes
 * Chords (major, minor and diminished)
 * Minor and major scale
-* Cadence 
+* Custom cadence cycles
+
 ![image](https://user-images.githubusercontent.com/16494571/178099925-080461eb-713f-4af7-b1b7-5797b79c2fa1.png)
 
 ## To-do:
